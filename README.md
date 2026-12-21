@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.png" alt="skillissue banner" width="100%"></p>
+
 # skillissue
 
 A collection of Agent Skills (`SKILL.md` folders) for Claude, Claude Code and other agents that support the skills format.

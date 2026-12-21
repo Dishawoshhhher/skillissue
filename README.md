@@ -17,6 +17,8 @@ third-party/   Skill packs by other authors, kept with their original LICENSE fi
 | `content-series-builder` | Builds multi-part carousel / reel / infographic series where every piece is a usable artifact (template, script, checklist, framework). |
 | `design-animate` | Animates a static SVG or raster design and exports a looping GIF under a size budget, with a live preview. |
 | `figma-console` | Working guide for the figma-console MCP server (Desktop Bridge / Local Mode). |
+| `linkedin-topic-check` | Scores a LinkedIn post topic for heat and brand fit, finds an angle, suggests alternatives, writes hooks and checks readability. |
+| `content-pillar-check` | Checks a post, script or idea against a brand's pillars, audience and voice bar, then returns SHIP / FIX / KILL with a fix path. |
 
 ### Third-party packs (`third-party/`)
 

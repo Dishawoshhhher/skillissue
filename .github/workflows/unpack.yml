@@ -1,0 +1,17 @@
+name: unpack
+on: push
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          tar xzf skillissue.tgz
+          git rm -q skillissue.tgz
+          git add -A
+          git config user.name "Dishawoshhhher"
+          git config user.email "Dishawoshhhher@users.noreply.github.com"
+          git commit -m "Add skills"
+          git push

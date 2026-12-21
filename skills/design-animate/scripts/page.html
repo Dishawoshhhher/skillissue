@@ -1,0 +1,25 @@
+<!doctype html>
+<html data-w="{{W}}" data-h="{{H}}"><head><meta charset="utf-8"><title>{{TITLE}}</title>
+<style>
+  html,body{margin:0;background:#e7e7ee}
+  body{display:flex;justify-content:center;align-items:center;min-height:100vh}
+  #stage>svg{height:100vh;width:auto;display:block;box-shadow:0 10px 40px rgba(0,0,0,.15)}
+  #hud{position:fixed;left:12px;bottom:12px;font:13px/1 monospace;color:#333;background:#fff;padding:8px 10px;border-radius:6px;opacity:.9}
+  body.capture{display:block;background:#fff}
+  body.capture #stage>svg{width:{{W}}px;height:{{H}}px;box-shadow:none}
+  body.capture #hud{display:none}
+</style></head>
+<body>
+<script>if (location.search.includes('capture')) document.body.className = 'capture';</script>
+<div id="stage">{{STAGE}}</div>
+<div id="hud">loading…</div>
+<script>{{RUNTIME}}</script>
+<script>
+A.ready.then(() => {
+  try {
+{{SPEC}}
+    A.start();
+  } catch (e) { A.fail(e); }
+}).catch(e => A.fail(e));
+</script>
+</body></html>

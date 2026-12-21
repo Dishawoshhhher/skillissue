@@ -1,0 +1,6 @@
+.env
+uploads/
+output/
+.DS_Store
+Thumbs.db
+__pycache__/
